@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Twin Lanterns — spot the difference</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="app">
+  <header id="titlebar">
+    <h1>🏮 Twin Lanterns</h1>
+    <div id="hud-level">Level 1 / 5</div>
+    <div id="hud-scene">Lantern Night Market</div>
+    <div id="hud-score">Score 0</div>
+    <div id="hud-streak"></div>
+  </header>
+
+  <section id="hud">
+    <div id="counter-box">
+      <span id="hud-counter">7 to find</span>
+      <span id="hud-dots">○ ○ ○ ○ ○ ○ ○</span>
+    </div>
+    <div id="timer-box">
+      <div id="timer-track"><div id="timer-bar"></div></div>
+      <span id="hud-timer">100s</span>
+    </div>
+    <div id="buttons">
+      <button id="btn-hint" type="button">💡 Hint −8s (H)</button>
+      <button id="btn-restart" type="button">↺ Restart (R)</button>
+      <button id="btn-mute" type="button">🔊 Sound on (M)</button>
+    </div>
+  </section>
+
+  <section id="board-wrap">
+    <canvas id="board" width="1196" height="470"></canvas>
+    <div id="overlay">
+      <div id="overlay-card">
+        <h2 id="overlay-title"></h2>
+        <p id="overlay-text"></p>
+        <button id="overlay-btn" type="button"></button>
+      </div>
+    </div>
+  </section>
+
+  <p id="hud-message">Two twin scenes — click either panel where they differ.</p>
+  <footer id="controls">
+    Click a panel to mark · Arrows/WASD move crosshair · Q/E switch panel ·
+    Enter/Space mark · H hint · R restart · N next · M mute · Misses cost 5s
+  </footer>
+</main>
+<script type="module" src="src/game.js"></script>
+</body>
+</html>
